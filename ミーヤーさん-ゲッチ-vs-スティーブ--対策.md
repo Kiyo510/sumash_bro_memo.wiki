@@ -17,3 +17,5 @@ https://youtu.be/24mkrTvHeZA?t=491
   - https://youtu.be/24mkrTvHeZA?t=1157
 - 空下確認して上B?
   - https://youtu.be/24mkrTvHeZA?t=1154
+- 弱運びの途中でガーキャン空N打てるかも
+  -  https://youtu.be/24mkrTvHeZA?t=1173
