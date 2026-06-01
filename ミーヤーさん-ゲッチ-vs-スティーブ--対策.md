@@ -7,3 +7,5 @@ https://youtu.be/24mkrTvHeZA?t=491
   - https://youtu.be/24mkrTvHeZA?t=836
 - トロッコは上Bが安定かも
   - https://youtu.be/24mkrTvHeZA?t=941
+- TNTは空前あてると吸収速くできる
+  - https://youtu.be/24mkrTvHeZA?t=1043
